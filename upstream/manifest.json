@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "product": "ASIX AX88179A USB Ethernet controller",
+  "driver_name": "ASIX USB NIC Linux Driver Source",
+  "driver_version": "4.1.0",
+  "package_revision": "asix1",
+  "release_date": "2026-04-24",
+  "product_page": "https://www.asix.com.tw/en/product/USBEthernet/Super-Speed_USB_Ethernet/AX88179A",
+  "download_url": "https://www.asix.com.tw/en/support/download/file/2150",
+  "archive_filename": "ASIX_USB_NIC_Linux_Driver_Source_v4.1.0.tar.bz2",
+  "archive_sha256": "fd650b715ee41d2a871e7a1c5ab5c42e01aa5a252cc9a4b4fcdb89f1287482b6",
+  "source_directory": "ASIX_USB_NIC_Linux_Driver_Source_v4.1.0",
+  "vendor_supported_kernel": "up to 6.14.x",
+  "module_name": "ax_usb_nic"
+}

@@ -1,0 +1,35 @@
+name: New ASIX driver release
+description: Report a release found on the official ASIX AX88179A product page.
+title: "[Upstream]: ASIX driver "
+labels:
+  - upstream
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Link only to the official ASIX product page or download endpoint. Do not
+        attach, mirror, or paste the archive or extracted vendor source.
+  - type: input
+    attributes:
+      label: Version and release date
+      placeholder: 4.1.0 / 2026-04-24
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Official ASIX product page
+      placeholder: https://www.asix.com.tw/en/product/...
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Vendor kernel claim
+      placeholder: up to 6.14.x
+    validations:
+      required: true
+  - type: checkboxes
+    attributes:
+      label: Confirmation
+      options:
+        - label: I did not attach or redistribute ASIX material.
+          required: true

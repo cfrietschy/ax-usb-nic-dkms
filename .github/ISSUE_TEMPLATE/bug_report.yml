@@ -1,0 +1,49 @@
+name: Build or packaging problem
+description: Report a reproducible build, DKMS, or packaging failure.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include secrets, hostnames, usernames, addresses, serial numbers,
+        ASIX source archives, generated Debian packages, or unredacted logs.
+  - type: checkboxes
+    attributes:
+      label: Safety confirmation
+      options:
+        - label: I did not test vendor mode through the only management interface.
+          required: true
+        - label: I removed private host and network information from this report.
+          required: true
+  - type: input
+    attributes:
+      label: Distribution and architecture
+      placeholder: Debian 13 amd64
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Kernel and header package
+      placeholder: 7.0.14-11-pve / proxmox-headers-7.0.14-11-pve
+    validations:
+      required: true
+  - type: dropdown
+    attributes:
+      label: Failure stage
+      options:
+        - Direct module compilation
+        - Debian package construction
+        - DKMS package installation
+        - Kernel upgrade or DKMS autoinstall
+        - Opt-in mode configuration
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Reproduction and redacted output
+      description: Include the exact command and the smallest relevant redacted output.
+      render: shell
+    validations:
+      required: true

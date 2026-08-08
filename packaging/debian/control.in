@@ -1,0 +1,16 @@
+Source: ax-usb-nic-dkms
+Section: kernel
+Priority: optional
+Maintainer: ax-usb-nic-dkms contributors <noreply@example.invalid>
+Build-Depends: debhelper-compat (= 13), dh-dkms
+Standards-Version: 4.6.2
+Rules-Requires-Root: no
+
+Package: ax-usb-nic-dkms
+Architecture: all
+Depends: dkms (>= 3.0.10), ${misc:Depends}
+Recommends: linux-headers-amd64
+Description: DKMS source for the ASIX AX88179A vendor USB Ethernet driver
+ This locally generated package installs the ASIX ax_usb_nic source into DKMS.
+ DKMS rebuilds the module when a compatible kernel and its headers are
+ installed. The module is deliberately opt-in and is not given USB aliases.

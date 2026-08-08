@@ -1,0 +1,37 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: ASIX USB NIC Linux Driver Source
+Source: https://www.asix.com.tw/en/product/USBEthernet/Super-Speed_USB_Ethernet/AX88179A
+Disclaimer: The upstream source is downloaded directly from ASIX and is not
+ distributed in the public project repository. This file describes the local
+ package assembled by scripts/build-deb.sh.
+
+Files: ax*.c ax*.h
+Copyright: 2022 ASIX Electronics Corporation
+License: GPL-2+
+ This program is free software; you can redistribute it and/or modify it under
+ the terms of the GNU General Public License as published by the Free Software
+ Foundation; either version 2 of the License, or (at your option) any later
+ version.
+ .
+ On Debian systems, the complete text of GNU General Public License version 2
+ is available in /usr/share/common-licenses/GPL-2.
+
+Files: Makefile Readme
+Copyright: 2022 ASIX Electronics Corporation
+License: GPL-2+
+ The archive does not place an explicit header on these ancillary files. They
+ are included only in the locally generated package and are treated under the
+ GPL notice supplied throughout the same ASIX source archive. Do not publicly
+ redistribute the generated package without obtaining appropriate legal advice
+ or written permission from ASIX.
+
+Files: debian/* PATCHES.md
+Copyright: 2026 ax-usb-nic-dkms contributors
+License: GPL-2+
+ This program is free software; you can redistribute it and/or modify it under
+ the terms of the GNU General Public License as published by the Free Software
+ Foundation; either version 2 of the License, or (at your option) any later
+ version.
+ .
+ On Debian systems, the complete text of GNU General Public License version 2
+ is available in /usr/share/common-licenses/GPL-2.

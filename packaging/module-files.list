@@ -1,0 +1,13 @@
+# Files required to build ax_usb_nic.ko. ASIX programming/test utilities are
+# deliberately excluded from the DKMS package.
+Makefile
+ax_config.h
+ax_ioctl.h
+ax_main.c
+ax_main.h
+ax88179_178a.c
+ax88179_178a.h
+ax88179a_772d.c
+ax88179a_772d.h
+ax_ptp.c
+ax_ptp.h

@@ -1,0 +1,17 @@
+#!/usr/bin/make -f
+
+%:
+	dh $@ --with dkms
+
+# Building the module belongs to DKMS on the target kernel, not to the
+# architecture-independent Debian package build.
+override_dh_auto_configure:
+
+override_dh_auto_build:
+
+override_dh_auto_test:
+
+# dh_install copies the reviewed source allowlist; never run the vendor target.
+override_dh_auto_install:
+
+override_dh_auto_clean:

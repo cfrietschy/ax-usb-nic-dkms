@@ -1,0 +1,11 @@
+Makefile usr/src/ax-usb-nic-@PACKAGE_VERSION@
+ax_config.h usr/src/ax-usb-nic-@PACKAGE_VERSION@
+ax_ioctl.h usr/src/ax-usb-nic-@PACKAGE_VERSION@
+ax_main.c usr/src/ax-usb-nic-@PACKAGE_VERSION@
+ax_main.h usr/src/ax-usb-nic-@PACKAGE_VERSION@
+ax88179_178a.c usr/src/ax-usb-nic-@PACKAGE_VERSION@
+ax88179_178a.h usr/src/ax-usb-nic-@PACKAGE_VERSION@
+ax88179a_772d.c usr/src/ax-usb-nic-@PACKAGE_VERSION@
+ax88179a_772d.h usr/src/ax-usb-nic-@PACKAGE_VERSION@
+ax_ptp.c usr/src/ax-usb-nic-@PACKAGE_VERSION@
+ax_ptp.h usr/src/ax-usb-nic-@PACKAGE_VERSION@

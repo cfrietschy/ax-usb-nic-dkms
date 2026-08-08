@@ -1,0 +1,23 @@
+From: ax-usb-nic-dkms contributors
+Date: Sat, 8 Aug 2026 00:00:00 +0000
+Subject: [PATCH 2/2] Keep the vendor module opt-in
+License: GPL-2.0-or-later
+
+Do not export USB modaliases from the downstream DKMS build. Installing the
+package must not make the vendor module race the native cdc_ncm or
+ax88179_178a drivers. The module still contains its device table and binds
+normally when explicitly loaded by name.
+---
+ ax_main.c | 6 +++++-
+ 1 file changed, 5 insertions(+), 1 deletion(-)
+
+diff --git a/ax_main.c b/ax_main.c
+--- a/ax_main.c
++++ b/ax_main.c
+@@ -3037,1 +3037,5 @@
+-MODULE_DEVICE_TABLE(usb, ax_usb_table);
++/* Modified 2026-08-08 by ax-usb-nic-dkms contributors:
++ * Keep this out-of-tree module opt-in. Loading ax_usb_nic explicitly still
++ * registers ax_usb_table and probes matching devices.
++ */
++/* MODULE_DEVICE_TABLE(usb, ax_usb_table); */

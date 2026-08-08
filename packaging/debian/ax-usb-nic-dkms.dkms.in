@@ -1,0 +1,10 @@
+# DKMS configuration for the ASIX vendor driver. -*- sh -*-
+PACKAGE_NAME="ax-usb-nic"
+PACKAGE_VERSION="@PACKAGE_VERSION@"
+
+BUILT_MODULE_NAME[0]="ax_usb_nic"
+DEST_MODULE_LOCATION[0]="/updates/dkms"
+AUTOINSTALL="yes"
+
+MAKE[0]="make ${parallel_jobs:+-j${parallel_jobs}} -C ${kernel_source_dir} M=${dkms_tree}/${PACKAGE_NAME}/${PACKAGE_VERSION}/build modules"
+CLEAN="make -C ${kernel_source_dir} M=${dkms_tree}/${PACKAGE_NAME}/${PACKAGE_VERSION}/build clean"
