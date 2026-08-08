@@ -31,7 +31,7 @@ jobs:
             bash build-essential bzip2 ca-certificates curl debhelper dh-dkms dkms \
             dpkg-dev file git kmod linux-headers-amd64 patch python3 shellcheck
 
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Validate repository scripts
         run: |
@@ -84,7 +84,7 @@ jobs:
           DEBIAN_FRONTEND=noninteractive apt-get install --yes --no-install-recommends \
             proxmox-headers-7.0
 
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Compile against current Proxmox 7.0 headers
         run: |
