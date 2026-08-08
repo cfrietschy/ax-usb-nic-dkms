@@ -35,7 +35,7 @@ jobs:
 
       - name: Open an issue for manual review
         if: steps.upstream.outputs.update == 'true'
-        uses: actions/github-script@v8
+        uses: actions/github-script@v9
         with:
           script: |
             const fs = require('fs');
