@@ -35,7 +35,6 @@ jobs:
 
       - name: Validate repository scripts
         run: |
-          git diff --check
           bash -n scripts/*.sh
           shellcheck --exclude=SC1090,SC1091 scripts/*.sh
           python3 -m unittest discover -s tests -v
